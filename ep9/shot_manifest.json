@@ -1,0 +1,569 @@
+[
+  {
+    "shot": 1,
+    "file": "ep9/images/01.jpg",
+    "src": "watermarked_img_8026877920602986945.jpg",
+    "start": 0.0,
+    "end": 5.8,
+    "dur": 5.8,
+    "desc": "نقشه سرهنگ با دایره قرمز روی میز"
+  },
+  {
+    "shot": 2,
+    "file": "ep9/images/02.jpg",
+    "src": "watermarked_img_14930495178610780143.jpg",
+    "start": 5.8,
+    "end": 9.08,
+    "dur": 3.28,
+    "desc": "سکوت مطلق در اتاقک نیمه‌تاریک"
+  },
+  {
+    "shot": 3,
+    "file": "ep9/images/03.jpg",
+    "src": "watermarked_img_4033442778960699067.jpg",
+    "start": 9.08,
+    "end": 15.0,
+    "dur": 5.92,
+    "desc": "پیرمردها و خانواده‌ها زیر پتو در انباری"
+  },
+  {
+    "shot": 4,
+    "file": "ep9/images/04.jpg",
+    "src": "watermarked_img_4273562469831163830.jpg",
+    "start": 15.0,
+    "end": 20.8,
+    "dur": 5.8,
+    "desc": "سعید بیدار و دم در انباری کشیک می‌ده"
+  },
+  {
+    "shot": 5,
+    "file": "ep9/images/05.jpg",
+    "src": "watermarked_img_9161224914263011636.jpg",
+    "start": 20.8,
+    "end": 25.8,
+    "dur": 5.0,
+    "desc": "نگاه‌های مشکوک بین سرپرست و دکتر"
+  },
+  {
+    "shot": 6,
+    "file": "ep9/images/06.jpg",
+    "src": "watermarked_img_7892470495301089265.jpg",
+    "start": 25.8,
+    "end": 30.89,
+    "dur": 5.09,
+    "desc": "نگاه مشکوک به رحیمی و نگهبان ماسک‌دار"
+  },
+  {
+    "shot": 7,
+    "file": "ep9/images/07.jpg",
+    "src": "watermarked_img_17054971313795594106.jpg",
+    "start": 30.89,
+    "end": 34.89,
+    "dur": 4.0,
+    "desc": "دست معاون روی قنداق تفنگ"
+  },
+  {
+    "shot": 8,
+    "file": "ep9/images/08.jpg",
+    "src": "watermarked_img_8228798235260593340.jpg",
+    "start": 34.89,
+    "end": 38.39,
+    "dur": 3.5,
+    "desc": "متهم کردن سرگروهبان سابق توسط معاون"
+  },
+  {
+    "shot": 9,
+    "file": "ep9/images/09.jpg",
+    "src": "watermarked_img_16042682673377910074.jpg",
+    "start": 38.39,
+    "end": 42.79,
+    "dur": 4.4,
+    "desc": "واکنش سرد و بدون پلک نگهبان ماسک‌دار"
+  },
+  {
+    "shot": 10,
+    "file": "ep9/images/10.jpg",
+    "src": "watermarked_img_12634532155159391682.jpg",
+    "start": 42.79,
+    "end": 48.39,
+    "dur": 5.6,
+    "desc": "فلاش‌بک دیشب روی تپه بدون بی‌سیم"
+  },
+  {
+    "shot": 11,
+    "file": "ep9/images/11.jpg",
+    "src": "watermarked_img_13987389112227447274.jpg",
+    "start": 48.39,
+    "end": 54.39,
+    "dur": 6.0,
+    "desc": "مداخله قهرمان برای جلوگیری از دعوا"
+  },
+  {
+    "shot": 12,
+    "file": "ep9/images/12.jpg",
+    "src": "watermarked_img_16733631528965194259.jpg",
+    "start": 54.39,
+    "end": 60.1,
+    "dur": 5.71,
+    "desc": "تا کردن نقشه: وقت تهمت نیست، باید تله بذاریم"
+  },
+  {
+    "shot": 13,
+    "file": "ep9/images/13.jpg",
+    "src": "watermarked_img_8876043713287641171.jpg",
+    "start": 60.1,
+    "end": 66.0,
+    "dur": 5.9,
+    "desc": "اعلام نقشه جعلی با صدای بلند جلوی همه"
+  },
+  {
+    "shot": 14,
+    "file": "ep9/images/14.jpg",
+    "src": "watermarked_img_9836035221663681606.jpg",
+    "start": 66.0,
+    "end": 71.8,
+    "dur": 5.8,
+    "desc": "نقشه جعلی: دو وانت از جاده خاکی شرق سمت کوره"
+  },
+  {
+    "shot": 15,
+    "file": "ep9/images/15.jpg",
+    "src": "watermarked_img_12511090275446844453.jpg",
+    "start": 71.8,
+    "end": 74.68,
+    "dur": 2.88,
+    "desc": "محفظه دکتر توی وانت اول"
+  },
+  {
+    "shot": 16,
+    "file": "ep9/images/16.jpg",
+    "src": "watermarked_img_13318183847500089171.jpg",
+    "start": 74.68,
+    "end": 77.9,
+    "dur": 3.22,
+    "desc": "جمع کردن وسایل و نگاه زیرچشمی رحیمی"
+  },
+  {
+    "shot": 17,
+    "file": "ep9/images/17.jpg",
+    "src": "watermarked_img_1831588366137642941.jpg",
+    "start": 77.9,
+    "end": 83.86,
+    "dur": 5.96,
+    "desc": "گفتن نقشه واقعی در راهرو به داداش و نگهبان"
+  },
+  {
+    "shot": 18,
+    "file": "ep9/images/18.jpg",
+    "src": "watermarked_img_5022769821741465115.jpg",
+    "start": 83.86,
+    "end": 88.5,
+    "dur": 4.64,
+    "desc": "تنظیم بی‌سیم یدکی روی کانال ۴ و بستن صدا"
+  },
+  {
+    "shot": 19,
+    "file": "ep9/images/19.jpg",
+    "src": "watermarked_img_10493427985131729590.jpg",
+    "start": 88.5,
+    "end": 93.24,
+    "dur": 4.74,
+    "desc": "چشم دوختن به چراغ سبز دریافت سیگنال"
+  },
+  {
+    "shot": 20,
+    "file": "ep9/images/20.jpg",
+    "src": "watermarked_img_6127797471928321676.jpg",
+    "start": 93.24,
+    "end": 98.8,
+    "dur": 5.56,
+    "desc": "ساعت ۱۲:۳۰ شب؛ چراغ‌های ایستگاه خاموش"
+  },
+  {
+    "shot": 21,
+    "file": "ep9/images/21.jpg",
+    "src": "watermarked_img_6278571744334110210.jpg",
+    "start": 98.8,
+    "end": 104.6,
+    "dur": 5.8,
+    "desc": "چشمک زدن ناگهانی چراغ سبز بی‌سیم در تاریکی"
+  },
+  {
+    "shot": 22,
+    "file": "ep9/images/22.jpg",
+    "src": "watermarked_img_16693877826029216594.jpg",
+    "start": 104.6,
+    "end": 110.4,
+    "dur": 5.8,
+    "desc": "سیگنال قوی زیر ۵۰ متر؛ اشاره به نگهبان"
+  },
+  {
+    "shot": 23,
+    "file": "ep9/images/23.jpg",
+    "src": "watermarked_img_15980487982067178451.jpg",
+    "start": 110.4,
+    "end": 114.48,
+    "dur": 4.08,
+    "desc": "حرکت بی‌صدا در برف پشت انباری ایستگاه"
+  },
+  {
+    "shot": 24,
+    "file": "ep9/images/24.jpg",
+    "src": "watermarked_img_6609477847691675299.jpg",
+    "start": 114.48,
+    "end": 118.4,
+    "dur": 3.92,
+    "desc": "دیدن سایه مرموز کنار تراکتور شکسته"
+  },
+  {
+    "shot": 25,
+    "file": "ep9/images/25.jpg",
+    "src": "watermarked_img_5830373317434297983.jpg",
+    "start": 118.4,
+    "end": 122.42,
+    "dur": 4.02,
+    "desc": "زمزمه با بی‌سیم جیبی روی کانال ۴"
+  },
+  {
+    "shot": 26,
+    "file": "ep9/images/26.jpg",
+    "src": "watermarked_img_7423621054211371406.jpg",
+    "start": 122.42,
+    "end": 124.9,
+    "dur": 2.48,
+    "desc": "انداختن نور چراغ‌قوه توی صورت خائن"
+  },
+  {
+    "shot": 27,
+    "file": "ep9/images/27.jpg",
+    "src": "watermarked_img_12315368361154828135.jpg",
+    "start": 124.9,
+    "end": 127.86,
+    "dur": 2.96,
+    "desc": "افتادن بی‌سیم از دست لرزان توی برف"
+  },
+  {
+    "shot": 28,
+    "file": "ep9/images/28.jpg",
+    "src": "watermarked_img_18264220752086819445.jpg",
+    "start": 127.86,
+    "end": 130.54,
+    "dur": 2.68,
+    "desc": "رحیمی‌یه! کلوزآپ بهت و ترس"
+  },
+  {
+    "shot": 29,
+    "file": "ep9/images/29.jpg",
+    "src": "watermarked_img_8738294742145471342.jpg",
+    "start": 130.54,
+    "end": 134.66,
+    "dur": 4.12,
+    "desc": "رسیدن معاون و بالا آوردن تفنگ روی رحیمی"
+  },
+  {
+    "shot": 30,
+    "file": "ep9/images/30.jpg",
+    "src": "watermarked_img_7239174904528554982.jpg",
+    "start": 134.66,
+    "end": 137.78,
+    "dur": 3.12,
+    "desc": "فریاد معاون: تموم این مدت می‌فروختی؟"
+  },
+  {
+    "shot": 31,
+    "file": "ep9/images/31.jpg",
+    "src": "watermarked_img_2261361323919324868.jpg",
+    "start": 137.78,
+    "end": 142.2,
+    "dur": 4.42,
+    "desc": "افتادن رحیمی روی زانوها با گریه"
+  },
+  {
+    "shot": 32,
+    "file": "ep9/images/32.jpg",
+    "src": "watermarked_img_809579581406662701.jpg",
+    "start": 142.2,
+    "end": 148.1,
+    "dur": 5.9,
+    "desc": "فلاش‌بک دستگیری رحیمی توسط گشت سرهنگ"
+  },
+  {
+    "shot": 33,
+    "file": "ep9/images/33.jpg",
+    "src": "watermarked_img_9853082513424755969.jpg",
+    "start": 148.1,
+    "end": 154.0,
+    "dur": 5.9,
+    "desc": "فلاش‌بک معامله سرد سرهنگ با رحیمی"
+  },
+  {
+    "shot": 34,
+    "file": "ep9/images/34.jpg",
+    "src": "watermarked_img_13299763089151992953.jpg",
+    "start": 154.0,
+    "end": 159.9,
+    "dur": 5.9,
+    "desc": "بچه‌های رحیمی در سرما: تهدید سرهنگ"
+  },
+  {
+    "shot": 35,
+    "file": "ep9/images/35.jpg",
+    "src": "watermarked_img_12397073928390812217.jpg",
+    "start": 159.9,
+    "end": 165.8,
+    "dur": 5.9,
+    "desc": "سکوت سنگین جلوی پدر شکسته"
+  },
+  {
+    "shot": 36,
+    "file": "ep9/images/36.jpg",
+    "src": "watermarked_img_4958378892410743509.jpg",
+    "start": 165.8,
+    "end": 170.2,
+    "dur": 4.4,
+    "desc": "پایین دادن لوله تفنگ معاون توسط قهرمان"
+  },
+  {
+    "shot": 37,
+    "file": "ep9/images/37.jpg",
+    "src": "watermarked_img_10912595039066308887.jpg",
+    "start": 170.2,
+    "end": 174.5,
+    "dur": 4.3,
+    "desc": "شلیک کنی آلوده‌ها می‌ریزن اینجا"
+  },
+  {
+    "shot": 38,
+    "file": "ep9/images/38.jpg",
+    "src": "watermarked_img_13899916144727219827.jpg",
+    "start": 174.5,
+    "end": 180.4,
+    "dur": 5.9,
+    "desc": "برداشتن بی‌سیم خائن از برف: تله برعکس"
+  },
+  {
+    "shot": 39,
+    "file": "ep9/images/39.jpg",
+    "src": "watermarked_img_9483925205567334720.jpg",
+    "start": 180.4,
+    "end": 186.1,
+    "dur": 5.7,
+    "desc": "ساعت ۱:۳۰ شب زیر نگاه قهرمان و نگهبان"
+  },
+  {
+    "shot": 40,
+    "file": "ep9/images/40.jpg",
+    "src": "watermarked_img_12440233332827416633.jpg",
+    "start": 186.1,
+    "end": 191.67,
+    "dur": 5.57,
+    "desc": "دست لرزان روی دکمه بی‌سیم کنار کاغذ"
+  },
+  {
+    "shot": 41,
+    "file": "ep9/images/41.jpg",
+    "src": "watermarked_img_16518236146543021639.jpg",
+    "start": 191.67,
+    "end": 196.35,
+    "dur": 4.68,
+    "desc": "تأیید شد؛ ساعت ۳:۳۰ از جاده خاکی شرق"
+  },
+  {
+    "shot": 42,
+    "file": "ep9/images/42.jpg",
+    "src": "watermarked_img_4281306905690841080.jpg",
+    "start": 196.35,
+    "end": 200.5,
+    "dur": 4.15,
+    "desc": "پنج ثانیه سکوت نفس‌گیر کنار بی‌سیم"
+  },
+  {
+    "shot": 43,
+    "file": "ep9/images/43.jpg",
+    "src": "watermarked_img_16068084287033306245.jpg",
+    "start": 200.5,
+    "end": 204.92,
+    "dur": 4.42,
+    "desc": "خش‌خش کردن بلندگوی بی‌سیم روی کانال ۴"
+  },
+  {
+    "shot": 44,
+    "file": "ep9/images/44.jpg",
+    "src": "watermarked_img_7615737527048607422.jpg",
+    "start": 204.92,
+    "end": 208.3,
+    "dur": 3.38,
+    "desc": "صدای بی‌سیم سرهنگ: آفرین رحیمی"
+  },
+  {
+    "shot": 45,
+    "file": "ep9/images/45.jpg",
+    "src": "watermarked_img_4901333844935079367.jpg",
+    "start": 208.3,
+    "end": 211.83,
+    "dur": 3.53,
+    "desc": "سر پیچ کانال شرق منتظرشونم، در رو باز بذار"
+  },
+  {
+    "shot": 46,
+    "file": "ep9/images/46.jpg",
+    "src": "watermarked_img_961230164665736307.jpg",
+    "start": 211.83,
+    "end": 216.6,
+    "dur": 4.77,
+    "desc": "لبخند تلخ قهرمان پس از قطع شدن بی‌سیم"
+  },
+  {
+    "shot": 47,
+    "file": "ep9/images/47.jpg",
+    "src": "watermarked_img_8431456583637296833.jpg",
+    "start": 216.6,
+    "end": 222.27,
+    "dur": 5.67,
+    "desc": "تقسیم سریع دو کلاشینکف و جعبه فشنگ"
+  },
+  {
+    "shot": 48,
+    "file": "ep9/images/48.jpg",
+    "src": "watermarked_img_10778051764322899015.jpg",
+    "start": 222.27,
+    "end": 228.0,
+    "dur": 5.73,
+    "desc": "سوار شدن دکتر، پیرمردها و بچه‌ها به وانت‌ها"
+  },
+  {
+    "shot": 49,
+    "file": "ep9/images/49.jpg",
+    "src": "watermarked_img_2731270443396514733.jpg",
+    "start": 228.0,
+    "end": 233.6,
+    "dur": 5.6,
+    "desc": "مسیر رودخانه خشک شمال‌غرب به جاده شمال"
+  },
+  {
+    "shot": 50,
+    "file": "ep9/images/50.jpg",
+    "src": "watermarked_img_3041454826438845932.jpg",
+    "start": 233.6,
+    "end": 238.2,
+    "dur": 4.6,
+    "desc": "جلو آمدن سعید و گرفتن سوییچ وانت دوم"
+  },
+  {
+    "shot": 51,
+    "file": "ep9/images/51.jpg",
+    "src": "watermarked_img_1069937046214425514.jpg",
+    "start": 238.2,
+    "end": 242.85,
+    "dur": 4.65,
+    "desc": "نشستن سعید پشت فرمان برای خروج خانواده‌ها"
+  },
+  {
+    "shot": 52,
+    "file": "ep9/images/52.jpg",
+    "src": "watermarked_img_1064666554847260520.jpg",
+    "start": 242.85,
+    "end": 248.5,
+    "dur": 5.65,
+    "desc": "ساعت ۳:۵۵ صبح؛ توقف ناگهانی بارش برف"
+  },
+  {
+    "shot": 53,
+    "file": "ep9/images/53.jpg",
+    "src": "watermarked_img_3943324534378322166.jpg",
+    "start": 248.5,
+    "end": 254.21,
+    "dur": 5.71,
+    "desc": "کنار رفتن ابرهای سیاه و نور نقره‌ای ماه"
+  },
+  {
+    "shot": 54,
+    "file": "ep9/images/54.jpg",
+    "src": "watermarked_img_13438612772032602041.jpg",
+    "start": 254.21,
+    "end": 260.01,
+    "dur": 5.8,
+    "desc": "روشن شدن کل دشت سفید با دید دو کیلومتری"
+  },
+  {
+    "shot": 55,
+    "file": "ep9/images/55.jpg",
+    "src": "watermarked_img_11507253327874910866.jpg",
+    "start": 260.01,
+    "end": 264.6,
+    "dur": 4.59,
+    "desc": "نگاه قهرمان با دوربین شکاری به افق"
+  },
+  {
+    "shot": 56,
+    "file": "ep9/images/56.jpg",
+    "src": "watermarked_img_7463647511823697421.jpg",
+    "start": 264.6,
+    "end": 267.47,
+    "dur": 2.87,
+    "desc": "بند آمدن نفس قهرمان از شوک"
+  },
+  {
+    "shot": 57,
+    "file": "ep9/images/57.jpg",
+    "src": "watermarked_img_14706433284607457085.jpg",
+    "start": 267.47,
+    "end": 273.2,
+    "dur": 5.73,
+    "desc": "دو تکه شدن شش ماشین مسلح سرهنگ"
+  },
+  {
+    "shot": 58,
+    "file": "ep9/images/58.jpg",
+    "src": "watermarked_img_8745809624259333581.jpg",
+    "start": 273.2,
+    "end": 278.4,
+    "dur": 5.2,
+    "desc": "نصف کاروان جاده شرق را بستند"
+  },
+  {
+    "shot": 59,
+    "file": "ep9/images/59.jpg",
+    "src": "watermarked_img_11922730640787649144.jpg",
+    "start": 278.4,
+    "end": 283.11,
+    "dur": 4.71,
+    "desc": "سه ماشین بی‌صدا مستقیم سمت ایستگاه کشاورزی"
+  },
+  {
+    "shot": 60,
+    "file": "ep9/images/60.jpg",
+    "src": "watermarked_img_3622902259619380100.jpg",
+    "start": 283.11,
+    "end": 286.2,
+    "dur": 3.09,
+    "desc": "کشیدن گلنگدن کلاشینکف غنیمتی"
+  },
+  {
+    "shot": 61,
+    "file": "ep9/images/61.jpg",
+    "src": "watermarked_img_15430218634084743784.jpg",
+    "start": 286.2,
+    "end": 290.6,
+    "dur": 4.4,
+    "desc": "نگاه به داداش، معاون، نگهبان و سعید"
+  },
+  {
+    "shot": 62,
+    "file": "ep9/images/62.jpg",
+    "src": "watermarked_img_15109270417773592970.jpg",
+    "start": 290.6,
+    "end": 294.8,
+    "dur": 4.2,
+    "desc": "این آخرین شب زمستونه..."
+  },
+  {
+    "shot": 63,
+    "file": "ep9/images/63.jpg",
+    "src": "watermarked_img_868722729627231565.jpg",
+    "start": 294.8,
+    "end": 299.69,
+    "dur": 4.89,
+    "desc": "پایان کلیف‌هنگر: ۵ مدافع برابر کاروان سرهنگ"
+  }
+]
