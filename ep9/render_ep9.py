@@ -3,11 +3,11 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFont
 
 IMG_DIR = "ep9/images"
-AUDIO_MP3 = "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output/S2E9-Audio-v2-FINAL.mp3"
+AUDIO_MP3 = "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output/S2E9-Audio-v3-FINAL.mp3"
 MANIFEST = "ep9/shot_manifest.json"
 CLIPS_DIR = "/tmp/ep9_clips"
 OUT_DIR = "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output"
-OUT_MP4 = f"{OUT_DIR}/S2E9-Khayen-dar-Istgah-1080p-FINAL.mp4"
+OUT_MP4 = f"{OUT_DIR}/S2E9-Khayen-dar-Istgah-1080p-FINAL-v2.mp4"
 QA_SHEET = "ep9/qa_final_ep9_sheet.jpg"
 
 os.makedirs(CLIPS_DIR, exist_ok=True)
