@@ -18,7 +18,7 @@ CHUNKS = [
     ("ep9-08r", "ep9/tts_audio/ep9-08r.mp3", 6.15,  True),
     ("ep9-09",  "ep9/tts_audio/ep9v2-09.mp3",  None,  False),
     ("ep9-10",  "ep9/tts_audio/ep9-10.mp3",  None,  False),
-    ("ep9-11",  "ep9/tts_audio/ep9-11.mp3",  None,  False),
+    ("ep9-11",  "ep9/tts_audio/ep9v2-11.mp3",  None,  False),
 ]
 
 TIGHT_PAUSE_CIDS = {"ep9-01", "ep9-02", "ep9-03", "ep9-04", "ep9-05", "ep9-06", "ep9-07", "ep9-09", "ep9-10", "ep9-11"}
@@ -333,7 +333,7 @@ add_sfx(t11 + 17.5, make_ak_bolt(), gain=0.24, pan=-0.1)                   # Cri
 add_sfx(t11 + asr_all["ep9-11"]["duration"] - 2.2, make_sub_hit(2.8), gain=0.28) # Cliffhanger sub-bass hit
 
 stereo = np.stack([np.clip(mix_L, -0.96, 0.96), np.clip(mix_R, -0.96, 0.96)], axis=1).astype(np.float32)
-out_mp3 = f"{OUT_DIR}/S2E9-Audio-v2-FINAL.mp3"
+out_mp3 = f"{OUT_DIR}/S2E9-Audio-v3-FINAL.mp3"
 p = subprocess.Popen([
     "ffmpeg", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "pipe:0",
     "-af", "loudnorm=I=-16.0:TP=-1.5:LRA=11",
@@ -341,6 +341,6 @@ p = subprocess.Popen([
 ], stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 p.communicate(stereo.tobytes())
 assert p.returncode == 0
-subprocess.run(["cp", out_mp3, "ep9/S2E9-Audio-v2-FINAL.mp3"], check=True)
+subprocess.run(["cp", out_mp3, "ep9/S2E9-Audio-v3-FINAL.mp3"], check=True)
 final_dur = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",out_mp3], text=True).strip())
 print(f"DONE! {out_mp3} -> {final_dur:.2f}s ({int(final_dur//60):02d}:{int(final_dur%60):02d})")
