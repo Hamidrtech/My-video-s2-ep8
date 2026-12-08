@@ -1,0 +1,443 @@
+[
+  {
+    "shot": 1,
+    "kind": "img",
+    "file": "ep10/images/01.jpg",
+    "src": "watermarked_img_9337303791574649515.jpg",
+    "start": 0.0,
+    "end": 5.95,
+    "dur": 5.95
+  },
+  {
+    "shot": 2,
+    "kind": "img",
+    "file": "ep10/images/02.jpg",
+    "src": "watermarked_img_9227240767412192496.jpg",
+    "start": 5.95,
+    "end": 11.9,
+    "dur": 5.95
+  },
+  {
+    "shot": 3,
+    "kind": "img",
+    "file": "ep10/images/03.jpg",
+    "src": "watermarked_img_18278857552307458910.jpg",
+    "start": 11.9,
+    "end": 17.85,
+    "dur": 5.95
+  },
+  {
+    "shot": 4,
+    "kind": "img",
+    "file": "ep10/images/04.jpg",
+    "src": "watermarked_img_2772506785346697045.jpg",
+    "start": 17.85,
+    "end": 23.8,
+    "dur": 5.95
+  },
+  {
+    "shot": 5,
+    "kind": "img",
+    "file": "ep10/images/05.jpg",
+    "src": "watermarked_img_11563327525280298507.jpg",
+    "start": 23.8,
+    "end": 29.75,
+    "dur": 5.95
+  },
+  {
+    "shot": 6,
+    "kind": "img",
+    "file": "ep10/images/06.jpg",
+    "src": "watermarked_img_6391527397447846334.jpg",
+    "start": 29.75,
+    "end": 35.7,
+    "dur": 5.95
+  },
+  {
+    "shot": 7,
+    "kind": "img",
+    "file": "ep10/images/07.jpg",
+    "src": "watermarked_img_14409284072459568230.jpg",
+    "start": 35.7,
+    "end": 41.65,
+    "dur": 5.95
+  },
+  {
+    "shot": 8,
+    "kind": "img",
+    "file": "ep10/images/08.jpg",
+    "src": "watermarked_img_7846456861875265872.jpg",
+    "start": 41.65,
+    "end": 47.6,
+    "dur": 5.95
+  },
+  {
+    "shot": 9,
+    "kind": "img",
+    "file": "ep10/images/09.jpg",
+    "src": "watermarked_img_2361151190873346541.jpg",
+    "start": 47.6,
+    "end": 53.55,
+    "dur": 5.95
+  },
+  {
+    "shot": 10,
+    "kind": "mot",
+    "file": "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output/EP10-Motion-01-Fuel-Trap.mp4",
+    "preview": "ep10/m1_prev.jpg",
+    "start": 53.55,
+    "end": 58.71,
+    "dur": 5.16
+  },
+  {
+    "shot": 11,
+    "kind": "img",
+    "file": "ep10/images/11.jpg",
+    "src": "watermarked_img_13360588787319541315.jpg",
+    "start": 58.71,
+    "end": 64.66,
+    "dur": 5.95
+  },
+  {
+    "shot": 12,
+    "kind": "img",
+    "file": "ep10/images/12.jpg",
+    "src": "watermarked_img_1265325551453964705.jpg",
+    "start": 64.66,
+    "end": 70.61,
+    "dur": 5.95
+  },
+  {
+    "shot": 13,
+    "kind": "img",
+    "file": "ep10/images/13.jpg",
+    "src": "watermarked_img_17395174033857077501.jpg",
+    "start": 70.61,
+    "end": 76.56,
+    "dur": 5.95
+  },
+  {
+    "shot": 14,
+    "kind": "img",
+    "file": "ep10/images/14.jpg",
+    "src": "watermarked_img_17528599600729707724.jpg",
+    "start": 76.56,
+    "end": 82.51,
+    "dur": 5.95
+  },
+  {
+    "shot": 15,
+    "kind": "img",
+    "file": "ep10/images/15.jpg",
+    "src": "watermarked_img_3946450407019250113.jpg",
+    "start": 82.51,
+    "end": 88.46,
+    "dur": 5.95
+  },
+  {
+    "shot": 16,
+    "kind": "img",
+    "file": "ep10/images/16.jpg",
+    "src": "watermarked_img_16165736744417728692.jpg",
+    "start": 88.46,
+    "end": 94.41,
+    "dur": 5.95
+  },
+  {
+    "shot": 17,
+    "kind": "img",
+    "file": "ep10/images/17.jpg",
+    "src": "watermarked_img_170573645552198177.jpg",
+    "start": 94.41,
+    "end": 100.36,
+    "dur": 5.95
+  },
+  {
+    "shot": 18,
+    "kind": "img",
+    "file": "ep10/images/18.jpg",
+    "src": "watermarked_img_2967533048817057465.jpg",
+    "start": 100.36,
+    "end": 106.31,
+    "dur": 5.95
+  },
+  {
+    "shot": 19,
+    "kind": "img",
+    "file": "ep10/images/19.jpg",
+    "src": "watermarked_img_7743323566954037938.jpg",
+    "start": 106.31,
+    "end": 112.26,
+    "dur": 5.95
+  },
+  {
+    "shot": 20,
+    "kind": "img",
+    "file": "ep10/images/20.jpg",
+    "src": "watermarked_img_340951461090073261.jpg",
+    "start": 112.26,
+    "end": 118.21,
+    "dur": 5.95
+  },
+  {
+    "shot": 21,
+    "kind": "img",
+    "file": "ep10/images/21.jpg",
+    "src": "watermarked_img_3145579281695019797.jpg",
+    "start": 118.21,
+    "end": 124.16,
+    "dur": 5.95
+  },
+  {
+    "shot": 22,
+    "kind": "img",
+    "file": "ep10/images/22.jpg",
+    "src": "watermarked_img_10312431626171057296.jpg",
+    "start": 124.16,
+    "end": 130.11,
+    "dur": 5.95
+  },
+  {
+    "shot": 23,
+    "kind": "img",
+    "file": "ep10/images/23.jpg",
+    "src": "watermarked_img_5300672237670095515.jpg",
+    "start": 130.11,
+    "end": 136.06,
+    "dur": 5.95
+  },
+  {
+    "shot": 24,
+    "kind": "img",
+    "file": "ep10/images/24.jpg",
+    "src": "watermarked_img_4438273559220433491.jpg",
+    "start": 136.06,
+    "end": 140.527,
+    "dur": 4.467
+  },
+  {
+    "shot": 25,
+    "kind": "img",
+    "file": "ep10/images/25.jpg",
+    "src": "watermarked_img_5506195807527528121.jpg",
+    "start": 140.527,
+    "end": 144.993,
+    "dur": 4.466
+  },
+  {
+    "shot": 26,
+    "kind": "img",
+    "file": "ep10/images/26.jpg",
+    "src": "watermarked_img_5667656196048472560.jpg",
+    "start": 144.993,
+    "end": 149.46,
+    "dur": 4.467
+  },
+  {
+    "shot": 27,
+    "kind": "img",
+    "file": "ep10/images/27.jpg",
+    "src": "watermarked_img_12111615489607208586.jpg",
+    "start": 149.46,
+    "end": 153.927,
+    "dur": 4.467
+  },
+  {
+    "shot": 28,
+    "kind": "img",
+    "file": "ep10/images/28.jpg",
+    "src": "watermarked_img_2091608995907627827.jpg",
+    "start": 153.927,
+    "end": 158.393,
+    "dur": 4.466
+  },
+  {
+    "shot": 29,
+    "kind": "img",
+    "file": "ep10/images/29.jpg",
+    "src": "watermarked_img_2669833576608784303.jpg",
+    "start": 158.393,
+    "end": 162.86,
+    "dur": 4.467
+  },
+  {
+    "shot": 30,
+    "kind": "img",
+    "file": "ep10/images/30.jpg",
+    "src": "watermarked_img_7085344544922795674.jpg",
+    "start": 162.86,
+    "end": 168.76,
+    "dur": 5.9
+  },
+  {
+    "shot": 31,
+    "kind": "img",
+    "file": "ep10/images/31.jpg",
+    "src": "watermarked_img_7468052117367749727.jpg",
+    "start": 168.76,
+    "end": 174.66,
+    "dur": 5.9
+  },
+  {
+    "shot": 32,
+    "kind": "mot",
+    "file": "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output/EP10-Motion-02-Escape-Countdown.mp4",
+    "preview": "ep10/m2_prev.jpg",
+    "start": 174.66,
+    "end": 180.56,
+    "dur": 5.9
+  },
+  {
+    "shot": 33,
+    "kind": "img",
+    "file": "ep10/images/33.jpg",
+    "src": "watermarked_img_3977769756430720230.jpg",
+    "start": 180.56,
+    "end": 186.11,
+    "dur": 5.55
+  },
+  {
+    "shot": 34,
+    "kind": "img",
+    "file": "ep10/images/34.jpg",
+    "src": "watermarked_img_3168576888707564374.jpg",
+    "start": 186.11,
+    "end": 191.66,
+    "dur": 5.55
+  },
+  {
+    "shot": 35,
+    "kind": "img",
+    "file": "ep10/images/35.jpg",
+    "src": "watermarked_img_8000794901193742569.jpg",
+    "start": 191.66,
+    "end": 197.61,
+    "dur": 5.95
+  },
+  {
+    "shot": 36,
+    "kind": "img",
+    "file": "ep10/images/36.jpg",
+    "src": "watermarked_img_14506716641639545572.jpg",
+    "start": 197.61,
+    "end": 203.56,
+    "dur": 5.95
+  },
+  {
+    "shot": 37,
+    "kind": "img",
+    "file": "ep10/images/37.jpg",
+    "src": "watermarked_img_8414907895201565390.jpg",
+    "start": 203.56,
+    "end": 209.51,
+    "dur": 5.95
+  },
+  {
+    "shot": 38,
+    "kind": "img",
+    "file": "ep10/images/38.jpg",
+    "src": "watermarked_img_1778029241965651443.jpg",
+    "start": 209.51,
+    "end": 215.46,
+    "dur": 5.95
+  },
+  {
+    "shot": 39,
+    "kind": "img",
+    "file": "ep10/images/39.jpg",
+    "src": "watermarked_img_12686300838200551604.jpg",
+    "start": 215.46,
+    "end": 221.014,
+    "dur": 5.554
+  },
+  {
+    "shot": 40,
+    "kind": "img",
+    "file": "ep10/images/40.jpg",
+    "src": "watermarked_img_15915665169212034779.jpg",
+    "start": 221.014,
+    "end": 226.568,
+    "dur": 5.554
+  },
+  {
+    "shot": 41,
+    "kind": "img",
+    "file": "ep10/images/41.jpg",
+    "src": "watermarked_img_13080960742693337721.jpg",
+    "start": 226.568,
+    "end": 232.122,
+    "dur": 5.554
+  },
+  {
+    "shot": 42,
+    "kind": "img",
+    "file": "ep10/images/42.jpg",
+    "src": "watermarked_img_14726401898709104956.jpg",
+    "start": 232.122,
+    "end": 237.676,
+    "dur": 5.554
+  },
+  {
+    "shot": 43,
+    "kind": "img",
+    "file": "ep10/images/43.jpg",
+    "src": "watermarked_img_8540404910720966066.jpg",
+    "start": 237.676,
+    "end": 243.23,
+    "dur": 5.554
+  },
+  {
+    "shot": 44,
+    "kind": "mot",
+    "file": "/working_dir/c_897fb9dda246716b/artifacts/file_generation/ttl=63d/output/EP10-Motion-03-Northern-Lab-Signal.mp4",
+    "preview": "ep10/m3_prev.jpg",
+    "start": 243.23,
+    "end": 249.23,
+    "dur": 6.0
+  },
+  {
+    "shot": 45,
+    "kind": "img",
+    "file": "ep10/images/45.jpg",
+    "src": "watermarked_img_218058933529826931.jpg",
+    "start": 249.23,
+    "end": 253.178,
+    "dur": 3.948
+  },
+  {
+    "shot": 46,
+    "kind": "img",
+    "file": "ep10/images/46.jpg",
+    "src": "watermarked_img_6296471979168379077.jpg",
+    "start": 253.178,
+    "end": 257.125,
+    "dur": 3.947
+  },
+  {
+    "shot": 47,
+    "kind": "img",
+    "file": "ep10/images/47.jpg",
+    "src": "watermarked_img_10742559663663110222.jpg",
+    "start": 257.125,
+    "end": 261.073,
+    "dur": 3.948
+  },
+  {
+    "shot": 48,
+    "kind": "img",
+    "file": "ep10/images/48.jpg",
+    "src": "watermarked_img_14869382295382698225.jpg",
+    "start": 261.073,
+    "end": 265.02,
+    "dur": 3.947
+  },
+  {
+    "shot": 49,
+    "kind": "img",
+    "file": "ep10/images/49.jpg",
+    "src": "watermarked_img_1599210681156087749.jpg",
+    "start": 265.02,
+    "end": 268.968,
+    "dur": 3.948
+  }
+]
